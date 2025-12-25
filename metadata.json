@@ -1,0 +1,5 @@
+{
+  "name": "MineReact 2D",
+  "description": "A fully functional 2D side-scrolling Minecraft-inspired game with world generation, mining, building, crafting, and a day/night cycle.",
+  "requestFramePermissions": []
+}
